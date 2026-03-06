@@ -1,0 +1,165 @@
+<HTML>
+	<head>
+    <meta charset="UTF-8">
+	<title>Mi página web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* 🔥 Fondo moderno */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+        }
+
+        header h1 {
+            text-align: center;
+            color: white;
+            padding: 30px;
+            margin: 0;
+        }
+
+        /* 📦 Sección fila */
+        .fila {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px;
+        }
+
+        /* 💎 Caja estilo glass */
+        .caja {
+            width: 40%;
+            padding: 25px;
+
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(100px);
+
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.3);
+
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+            transition: all 0.9s ease;
+        }
+
+        .caja:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+        }
+
+
+        /* 🖼 Imagen */
+        .imagen {
+            width: 300px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+	.imagenP {
+            width: 150px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+.imagenM {
+            width: 165px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+
+
+        .imagen:hover {
+            transform: scale(1.05);
+        }
+
+        /* 📱 Responsive */
+        @media (max-width: 768px) {
+            .fila {
+                flex-direction: column;
+            }
+
+            .caja {
+                width: 80%;
+                text-align: center;
+            }
+
+            .imagen {
+                width: 80%;
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- 📦 Caja izquierda - Imagen derecha -->
+<section class="fila">
+    <div class="caja">
+        <!--TABLA-->
+		<center>
+			<table name="mi tabla" border="5" bgcolor="white" cellspacing="1" cellpadding="5">
+				<tr>
+					<center><th bgcolor="grey"><B>Nombre</th>
+					<th bgcolor="grey">Hora</th>
+					<th bgcolor="grey">Paza</font></th>
+					<th bgcolor="grey">Horario</th></B></center>
+				</tr>
+				<tr>
+					<td>Introducción a XHTML</td>
+					<td>20</td>
+					<td>20</td>
+					<td>09:00 - 13:00</td>
+					
+					
+				</tr>
+				<tr>
+					<td>CSS avanzado</td>
+					<td>40</td>
+					<td>15</td>
+					<td>16:00 - 20:00</td>
+					
+					
+				</tr>
+				<tr>
+					<td>Taller de usabilidad</td>
+					<td>40</td>
+					<td>10</td>
+					<td>16:00 - 20:00</td>
+					
+				</tr>
+				
+				<tr>
+					<th>Introducción a AJAX</th>
+					<th>60</th>
+					<th>20</th>
+					<th>8:30 - 12:30</th>
+				</tr>
+
+			</table>
+		</center>
+
+
+</div></p>
+   
+</section>
+
+	</body>
+</HTML>
